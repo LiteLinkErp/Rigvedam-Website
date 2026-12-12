@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ServicesSection } from "@/components/home/ServicesSection";
@@ -22,23 +23,30 @@ const deploymentOptions = [
     points: [
       "Full data sovereignty & control",
       "Works in low-connectivity environments",
-      "One-time license, no recurring fees",
-      "Custom integrations with existing systems",
+      "Your own server, your own LAN",
+      "Same features as the cloud version",
     ],
   },
 ];
 
 const Services = () => (
   <div className="min-h-screen">
+    <Helmet>
+      <title>Services | LiteLink ERP</title>
+      <meta name="description" content="Implementation, data migration, training, and ongoing support for LiteLink ERP — plus cloud or on-premises deployment options." />
+      <meta property="og:title" content="LiteLink ERP Services" />
+      <meta property="og:url" content="https://www.litelinkerp.com/services" />
+    </Helmet>
     <Navbar />
 
     <section className="py-24 md:py-32 bg-gradient-hero bg-gradient-mesh">
       <div className="container max-w-3xl">
         <ScrollReveal>
           <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">What We Do</p>
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Services built for modern businesses</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Getting you live, and keeping you supported</h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            From mobile apps to intelligent automation — RigVedam Solutions covers the full digital stack so you can focus on growth.
+            Setup, data migration, training, and support — everything you need to get your business
+            running on LiteLink and stay supported after.
           </p>
         </ScrollReveal>
       </div>

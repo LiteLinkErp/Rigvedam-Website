@@ -17,7 +17,7 @@ export const CTASection = () => (
               Ready to simplify your operations?
             </h2>
             <p className="text-primary-foreground/80 text-lg mb-8 max-w-lg mx-auto">
-              Join 2,400+ companies that replaced their tool sprawl with LiteLink. Start your free trial today.
+              Start your free 30-day trial today — no credit card required.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
               <Button size="xl" variant="accent" asChild>

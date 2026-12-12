@@ -8,43 +8,43 @@ import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/Scroll
 const benefits = [
   {
     icon: TrendingUp,
-    title: "Revenue share",
-    desc: "Earn ongoing revenue share on every client you refer, implement, or support — with transparent monthly payouts.",
+    title: "Margin on every signup",
+    desc: "Earn a margin on every client you bring on, plus ongoing support revenue as they keep using LiteLink.",
   },
   {
     icon: Award,
-    title: "Certification programme",
-    desc: "Get certified as a LiteLink Implementation Partner. Training, exams, and badging provided at no cost.",
+    title: "Hands-on onboarding",
+    desc: "We'll walk you through LiteLink directly so you can implement and support it confidently for your own clients.",
   },
   {
     icon: Users,
-    title: "Co-marketing support",
-    desc: "Joint marketing activities, co-branded collateral, and priority listing in our partner directory.",
+    title: "Direct access to us",
+    desc: "A direct line to the team that built LiteLink — not a tiered support queue.",
   },
   {
     icon: Globe,
-    title: "Global network",
-    desc: "Access our network of partners across India, Dubai, and Africa for collaboration and referral opportunities.",
+    title: "Built for your market",
+    desc: "A product your clients in Zambia and DRC will actually recognize as built for them, not adapted from somewhere else.",
   },
 ];
 
 const partnerTypes = [
   {
     name: "Implementation Partner",
-    desc: "Deploy and configure LiteLink for clients in your region. Receive implementation fees and ongoing support revenue.",
-    requirements: ["ERP implementation experience", "Minimum 2 certified consultants", "Coverage in at least one industry vertical"],
+    desc: "Deploy and configure LiteLink for clients in your region. Earn implementation fees and ongoing support revenue.",
+    requirements: ["ERP or accounting-software implementation experience", "Based in or serving Zambia/DRC"],
     highlight: false,
   },
   {
     name: "Reseller Partner",
-    desc: "Sell LiteLink licences and earn margin on every deal. Full sales support and pre-sales collateral provided.",
-    requirements: ["Active B2B sales capability", "Regional presence", "Customer success track record"],
+    desc: "Sell LiteLink to your clients and earn margin on every signup.",
+    requirements: ["Active B2B sales relationships in retail/wholesale", "Based in or serving Zambia/DRC"],
     highlight: true,
   },
   {
-    name: "Technology Partner",
-    desc: "Build integrations or complementary solutions on top of LiteLink. Co-sell and co-market with us.",
-    requirements: ["Software product or SaaS", "API integration capability", "Compatible target market"],
+    name: "Accounting/IT Consultancy",
+    desc: "Already advise retail or wholesale clients on their systems? Add LiteLink to what you offer them.",
+    requirements: ["Existing client relationships in retail/wholesale", "Based in or serving Zambia/DRC"],
     highlight: false,
   },
 ];
@@ -52,17 +52,17 @@ const partnerTypes = [
 const Partners = () => (
   <div className="min-h-screen">
     <Helmet>
-      <title>Partner with LiteLink ERP | Rigvedam Solutions Partner Programme</title>
+      <title>Partner with LiteLink ERP | Zambia & DRC</title>
       <meta
         name="description"
-        content="Join the LiteLink ERP partner programme — become an implementation partner, reseller, or technology partner. Revenue share, certification, and co-marketing support."
+        content="Become a LiteLink ERP implementation partner, reseller, or consultancy partner in Zambia and DRC — margin on signup plus ongoing support revenue."
       />
       <meta property="og:title" content="LiteLink ERP Partner Programme" />
       <meta
         property="og:description"
-        content="Implementation partners, resellers, and technology partners — join the LiteLink ERP partner network."
+        content="Implementation partners, resellers, and consultancies — join the LiteLink ERP partner network in Zambia and DRC."
       />
-      <meta property="og:url" content="https://erp-chi-plum.vercel.app/partners" />
+      <meta property="og:url" content="https://www.litelinkerp.com/partners" />
     </Helmet>
 
     <Navbar />
@@ -81,8 +81,8 @@ const Partners = () => (
             <br />with LiteLink ERP
           </h1>
           <p className="text-lg text-white/75 leading-relaxed mb-8 max-w-2xl">
-            Join the Rigvedam Solutions partner network and build a recurring revenue stream by
-            delivering LiteLink ERP to businesses across India, the Middle East, and Africa.
+            Join the Rigvedam Innovations partner network and build a recurring revenue stream by
+            bringing LiteLink ERP to retail and wholesale businesses in Zambia and DRC.
           </p>
           <Link
             to="/contact"

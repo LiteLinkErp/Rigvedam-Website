@@ -15,75 +15,70 @@ import {
 const plans = [
   {
     name: "Starter",
-    price: "$49",
-    period: "/user/mo",
-    desc: "For small teams getting organized.",
+    price: "$19",
+    period: "/mo",
+    desc: "For a single-location shop.",
     cta: "Start Free Trial",
     variant: "outline" as const,
     features: [
-      "Up to 10 users",
-      "Finance & Invoicing",
-      "Inventory basics",
-      "5 GB storage",
+      "1-2 users",
+      "Point of Sale",
+      "Core Inventory",
+      "Basic Sales & Purchase",
       "Email support",
       "Standard reports",
     ],
   },
   {
-    name: "Business",
-    price: "$99",
-    period: "/user/mo",
-    desc: "For growing companies that need more power.",
+    name: "Growth",
+    price: "$49",
+    period: "/mo",
+    desc: "For multi-location retailers & small wholesalers.",
     cta: "Start Free Trial",
     variant: "gradient" as const,
     popular: true,
     features: [
-      "Up to 100 users",
-      "All 8 core modules",
-      "Automation engine",
-      "50 GB storage",
+      "Up to 5 users, 3 locations",
+      "Full Sales, Purchase & Inventory cycle",
+      "Finance module (double-entry)",
+      "Multi-currency",
       "Priority support",
-      "Custom reports & dashboards",
-      "API access",
-      "SSO / SAML",
+      "Custom reports",
     ],
   },
   {
     name: "Enterprise",
     price: "Custom",
     period: "",
-    desc: "For large organizations with complex needs.",
+    desc: "For multi-entity distributors with complex needs.",
     cta: "Contact Sales",
     variant: "outline" as const,
     features: [
-      "Unlimited users",
-      "All modules + add-ons",
+      "Unlimited users & locations",
+      "Everything in Growth",
+      "Multi-entity accounting",
       "Dedicated account manager",
-      "Unlimited storage",
-      "24/7 phone support",
-      "Custom integrations",
-      "On-premise option",
-      "SLA guarantee (99.99%)",
-      "Data residency options",
+      "Priority SLA",
     ],
   },
 ];
 
 const faqs = [
   { q: "Can I switch plans later?", a: "Absolutely. You can upgrade or downgrade at any time. Changes take effect at the start of your next billing cycle, and we prorate the difference." },
-  { q: "Is there a free trial?", a: "Yes — every plan comes with a 14-day free trial. No credit card required. You get full access to all features in your chosen tier." },
-  { q: "What happens to my data if I cancel?", a: "Your data remains accessible for 30 days after cancellation. You can export everything as CSV or JSON at any time. After 30 days, data is permanently deleted." },
-  { q: "Do you offer discounts for annual billing?", a: "Yes, annual billing saves you 20% compared to monthly. We also offer special pricing for nonprofits and educational institutions." },
-  { q: "Can I add modules à la carte?", a: "On the Business and Enterprise plans, you can add specialized modules (like Manufacturing or Forecasting) individually. Contact our sales team for module pricing." },
+  { q: "Is there a free trial?", a: "Yes — every plan comes with a 30-day free trial. No credit card required. You get full access to all features in your chosen tier." },
+  { q: "What happens to my data if I cancel?", a: "Your data remains accessible for 30 days after cancellation. You can export everything at any time. After 30 days, data is permanently deleted." },
+  { q: "Do you offer discounts for annual billing?", a: "Yes, annual billing is available and saves you compared to paying monthly — contact us for the exact annual rate." },
+  { q: "Does LiteLink work without internet?", a: "Yes — LiteLink is offline-first. Sales, stock, and purchases keep working with no connection, and sync automatically once you're back online." },
+  { q: "Are ZRA Smart Invoice and DRC e-invoicing supported?", a: "Yes — LiteLink is built to handle Zambia's ZRA Smart Invoice and DRC's DGI e-invoicing requirements as part of your normal Sales workflow." },
 ];
 
 const Pricing = () => (
   <div className="min-h-screen">
     <Helmet>
-      <title>Pricing — Simple & Transparent | LiteLink ERP by Rigvedam Solutions</title>
-      <meta name="description" content="LiteLink ERP pricing — Starter, Business, and Enterprise plans. No hidden fees, 14-day free trial, and per-user monthly pricing starting at $49/user/mo." />
+      <title>Pricing — Simple & Transparent | LiteLink ERP</title>
+      <meta name="description" content="LiteLink ERP pricing for Zambia & DRC — Starter, Growth, and Enterprise plans. No hidden fees, 30-day free trial, starting at $19/mo." />
       <meta property="og:title" content="LiteLink ERP Pricing — Simple & Transparent" />
-      <meta property="og:url" content="https://erp-chi-plum.vercel.app/pricing" />
+      <meta property="og:url" content="https://www.litelinkerp.com/pricing" />
     </Helmet>
     <Navbar />
 

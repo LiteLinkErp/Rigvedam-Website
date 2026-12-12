@@ -3,13 +3,13 @@ import { ArrowRight, ArrowUpRight, TrendingUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 
-const industryIcons = ["FMCG", "Chemical", "Plastic", "Pharma", "Trading", "Engineering", "Process Mfg", "Education"];
+const moduleTags = ["POS", "Inventory", "Sales", "Purchase", "Finance", "Multi-Currency", "Offline Sync"];
 
 const miniStats = [
-  { label: "Revenue", value: "₹2.8Cr", change: "+12%", up: true },
-  { label: "Orders", value: "1,847", change: "+8%", up: true },
-  { label: "Inventory", value: "98.2%", change: "+1.4%", up: true },
-  { label: "Payroll", value: "On Time", change: "100%", up: true },
+  { label: "Sales Today", value: "$1,240", change: "+9%", up: true },
+  { label: "Orders", value: "38", change: "+5%", up: true },
+  { label: "Stock on Hand", value: "96.4%", change: "+1.1%", up: true },
+  { label: "Sync Status", value: "Up to date", change: "Offline-ready", up: true },
 ];
 
 const chartBars = [38, 52, 44, 68, 72, 58, 82, 76, 90, 84, 96, 88];
@@ -40,18 +40,18 @@ export const Hero = () => (
             className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm text-white/80 mb-6"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-[#F59E0B] animate-pulse" />
-            Now in public beta — 2,400+ companies onboarded
+            Built for Zambia & DRC — offline-first by design
           </motion.div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
-            Run Your Entire Business
+            Run Your Business
             <motion.span
               className="block text-[#F59E0B]"
               initial={{ opacity: 0, x: -16 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.25, ease }}
             >
-              From One Place
+              Even Offline
             </motion.span>
           </h1>
 
@@ -61,8 +61,9 @@ export const Hero = () => (
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.35, ease }}
           >
-            LiteLink ERP unifies inventory, finance, HR, and operations into one
-            intelligent platform — built for Indian industry, trusted by 2,400+ companies.
+            LiteLink ERP unifies POS, inventory, sales, purchase, and finance into
+            one platform built specifically for Zambia and DRC retail and wholesale
+            businesses — it keeps working even when your connection doesn't.
           </motion.p>
 
           <motion.div
@@ -89,7 +90,7 @@ export const Hero = () => (
                 className="border-white/30 text-white hover:bg-white/10 hover:text-white hover:border-white/50"
                 asChild
               >
-                <Link to="/contact">Watch Demo</Link>
+                <Link to="/contact">Book a Demo</Link>
               </Button>
             </motion.div>
           </motion.div>
@@ -101,10 +102,10 @@ export const Hero = () => (
             transition={{ duration: 0.4, delay: 0.6 }}
           >
             <p className="text-xs text-white/50 uppercase tracking-wider mb-3 font-medium">
-              Industries served
+              What's inside
             </p>
             <div className="flex flex-wrap gap-2">
-              {industryIcons.map((name, i) => (
+              {moduleTags.map((name, i) => (
                 <motion.span
                   key={name}
                   initial={{ opacity: 0, scale: 0.75 }}
@@ -136,7 +137,7 @@ export const Hero = () => (
               </div>
               <div className="flex-1 flex justify-center">
                 <div className="bg-white/10 rounded-md px-4 py-1 text-xs text-white/50 font-mono">
-                  app.litelinkErp.io/dashboard
+                  app.litelinkerp.com/dashboard
                 </div>
               </div>
             </div>
@@ -174,7 +175,7 @@ export const Hero = () => (
 
               {/* Chart — bars animate up from 0 */}
               <div className="rounded-xl bg-white/5 border border-white/10 p-3">
-                <p className="text-white/50 text-xs mb-3">Revenue — last 12 months</p>
+                <p className="text-white/50 text-xs mb-3">Sales — last 12 months</p>
                 <div className="flex items-end gap-1 h-16">
                   {chartBars.map((h, i) => (
                     <motion.div
@@ -191,7 +192,7 @@ export const Hero = () => (
 
               {/* Module pills */}
               <div className="flex flex-wrap gap-1.5 mt-4">
-                {["Finance", "Inventory", "HR", "Sales", "Production", "Compliance"].map((m, i) => (
+                {["POS", "Inventory", "Sales", "Purchase", "Finance", "Reports"].map((m, i) => (
                   <motion.span
                     key={m}
                     initial={{ opacity: 0 }}

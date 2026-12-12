@@ -1,6 +1,6 @@
 import { useParams, Link, Navigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { ArrowRight, CheckCircle2, Star } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { CTASection } from "@/components/home/CTASection";
@@ -18,16 +18,16 @@ const IndustryPage = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>{data.label} ERP Solution | LiteLink ERP by Rigvedam Solutions</title>
+        <title>{data.label} ERP Solution | LiteLink ERP</title>
         <meta name="description" content={data.metaDesc} />
         <meta
           property="og:title"
-          content={`${data.label} ERP Solution | LiteLink ERP by Rigvedam Solutions`}
+          content={`${data.label} ERP Solution | LiteLink ERP`}
         />
         <meta property="og:description" content={data.metaDesc} />
         <meta
           property="og:url"
-          content={`https://erp-chi-plum.vercel.app/solutions/${data.slug}`}
+          content={`https://www.litelinkerp.com/solutions/${data.slug}`}
         />
       </Helmet>
 
@@ -135,49 +135,6 @@ const IndustryPage = () => {
               </StaggerItem>
             ))}
           </StaggerContainer>
-        </div>
-      </section>
-
-      {/* KPIs */}
-      <section className="py-16 bg-slate-50 border-y border-border">
-        <div className="container">
-          <StaggerContainer className="grid grid-cols-3 gap-8 max-w-2xl mx-auto text-center">
-            {data.kpis.map((k) => (
-              <StaggerItem key={k.label}>
-                <p className="text-4xl font-extrabold text-primary tabular-nums">{k.number}</p>
-                <p className="text-sm font-semibold text-slate-700 mt-1">{k.label}</p>
-              </StaggerItem>
-            ))}
-          </StaggerContainer>
-        </div>
-      </section>
-
-      {/* Testimonial */}
-      <section className="py-20 md:py-24 bg-white">
-        <div className="container max-w-2xl">
-          <ScrollReveal>
-            <div className="rounded-2xl border border-border bg-card p-8 md:p-10 shadow-soft text-center">
-              <div className="flex gap-0.5 justify-center mb-5">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} size={16} className="fill-accent text-accent" />
-                ))}
-              </div>
-              <p className="text-lg leading-relaxed mb-6 italic text-slate-700">
-                "{data.testimonial.quote}"
-              </p>
-              <div className="flex items-center justify-center gap-3">
-                <div className="h-10 w-10 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold">
-                  {data.testimonial.initials}
-                </div>
-                <div className="text-left">
-                  <p className="font-semibold text-sm">{data.testimonial.name}</p>
-                  <p className="text-xs text-muted-foreground">
-                    {data.testimonial.role}, {data.testimonial.company}
-                  </p>
-                </div>
-              </div>
-            </div>
-          </ScrollReveal>
         </div>
       </section>
 

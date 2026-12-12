@@ -2,27 +2,20 @@ import { useState, useRef, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
   Menu, X, ChevronDown,
-  Package, FlaskConical, Factory, Stethoscope,
-  BarChart3, Wrench, Settings, GraduationCap,
+  Store, Warehouse,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const industryLinks = [
-  { label: "FMCG", href: "/solutions/fmcg", icon: Package },
-  { label: "Chemical", href: "/solutions/chemical", icon: FlaskConical },
-  { label: "Plastic", href: "/solutions/plastic", icon: Factory },
-  { label: "Pharmaceuticals", href: "/solutions/pharma", icon: Stethoscope },
-  { label: "Trading", href: "/solutions/trading", icon: BarChart3 },
-  { label: "Engineering", href: "/solutions/engineering", icon: Wrench },
-  { label: "Process Manufacturing", href: "/solutions/process-manufacturing", icon: Settings },
-  { label: "Education", href: "/solutions/education", icon: GraduationCap },
+  { label: "Retail Shops", href: "/solutions/retail", icon: Store },
+  { label: "Wholesale & Distribution", href: "/solutions/wholesale", icon: Warehouse },
 ];
 
 const navLinks = [
   { label: "Features", href: "/features" },
-  { label: "DRC", href: "/drc" },
+  { label: "Zambia & DRC", href: "/drc" },
   { label: "Pricing", href: "/pricing" },
   { label: "Resources", href: "/resources" },
   { label: "About", href: "/about" },
@@ -94,7 +87,7 @@ export const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex flex-col leading-none shrink-0">
             <span className="text-lg font-bold text-[#4F46E5]">LiteLink ERP</span>
-            <span className="text-xs text-slate-400 font-normal">by Rigvedam Solutions</span>
+            <span className="text-xs text-slate-400 font-normal">by Rigvedam Innovations</span>
           </Link>
 
           {/* Desktop nav */}
@@ -229,7 +222,7 @@ export const Navbar = () => {
             <div className="flex items-center justify-between p-5 border-b border-border">
               <Link to="/" className="flex flex-col leading-none" onClick={() => setMobileOpen(false)}>
                 <span className="text-lg font-bold text-[#4F46E5]">LiteLink ERP</span>
-                <span className="text-xs text-slate-400">by Rigvedam Solutions</span>
+                <span className="text-xs text-slate-400">by Rigvedam Innovations</span>
               </Link>
               <motion.button
                 whileTap={{ scale: 0.9 }}

@@ -4,19 +4,15 @@ import { Mail, Phone, MapPin } from "lucide-react";
 const productLinks = [
   { label: "Features", href: "/features" },
   { label: "Pricing", href: "/pricing" },
-  { label: "DRC", href: "/drc" },
+  { label: "Zambia & DRC", href: "/drc" },
   { label: "Resources", href: "/resources" },
   { label: "Integrations", href: "/integrations" },
   { label: "Changelog", href: "/changelog" },
 ];
 
 const solutionLinks = [
-  { label: "FMCG", href: "/solutions/fmcg" },
-  { label: "Chemical", href: "/solutions/chemical" },
-  { label: "Pharmaceutical", href: "/solutions/pharma" },
-  { label: "Trading", href: "/solutions/trading" },
-  { label: "Engineering", href: "/solutions/engineering" },
-  { label: "Education", href: "/solutions/education" },
+  { label: "Retail Shops", href: "/solutions/retail" },
+  { label: "Wholesale & Distribution", href: "/solutions/wholesale" },
 ];
 
 const companyLinks = [
@@ -29,9 +25,10 @@ const companyLinks = [
 ];
 
 const contactInfo = [
-  { icon: Mail, value: "hello@litelinkErp.io" },
-  { icon: Phone, value: "+91 95280 XXXXX" },
-  { icon: MapPin, value: "India · Dubai · Africa" },
+  { icon: Mail, value: "info@litelinkerp.com" },
+  { icon: Phone, value: "+971 50 221 5364 (WhatsApp)" },
+  { icon: Phone, value: "+91 89535 89055" },
+  { icon: MapPin, value: "Serving Zambia & DRC" },
 ];
 
 export const Footer = () => (
@@ -42,10 +39,10 @@ export const Footer = () => (
         <div className="col-span-2 md:col-span-1">
           <Link to="/" className="flex flex-col leading-none mb-4">
             <span className="text-base font-bold text-[#4F46E5]">LiteLink ERP</span>
-            <span className="text-xs text-slate-400">by Rigvedam Solutions</span>
+            <span className="text-xs text-slate-400">by Rigvedam Innovations</span>
           </Link>
           <p className="text-sm text-muted-foreground leading-relaxed mb-5">
-            Modern ERP for Indian industry — FMCG, Chemical, Pharma, Trading, Engineering & more.
+            Offline-first POS and ERP for Zambia & DRC retail and wholesale businesses.
           </p>
           <div className="space-y-2">
             {contactInfo.map((c) => (
@@ -132,34 +129,8 @@ export const Footer = () => (
 
       <div className="mt-12 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4">
         <p className="text-sm text-muted-foreground">
-          © 2025 Rigvedam Solutions. LiteLink ERP. All rights reserved.
+          © 2026 Rigvedam Innovations. LiteLink ERP. All rights reserved.
         </p>
-        <div className="flex gap-6">
-          <a
-            href="https://twitter.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-          >
-            Twitter
-          </a>
-          <a
-            href="https://linkedin.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-          >
-            LinkedIn
-          </a>
-          <a
-            href="https://github.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-          >
-            GitHub
-          </a>
-        </div>
       </div>
     </div>
   </footer>

@@ -1,50 +1,50 @@
 import { Link } from "react-router-dom";
-import { Box, CreditCard, Users, Settings, BarChart3, Shield } from "lucide-react";
+import { ShoppingCart, Box, FileText, Truck, CreditCard, BarChart3 } from "lucide-react";
 import { motion } from "framer-motion";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ScrollReveal";
 
 const modules = [
   {
+    icon: ShoppingCart,
+    name: "Point of Sale",
+    desc: "Fast checkout built for a till, not a back office — works offline and syncs the moment you're back online.",
+    href: "/features#pos",
+    image: "/images/sales.jpg",
+  },
+  {
     icon: Box,
-    name: "Inventory Management",
-    desc: "Multi-location stock tracking, automated reorder points, barcode scanning, and batch traceability.",
+    name: "Inventory",
+    desc: "Multi-location stock tracking, batch/serial traceability, and barcode scanning across every store.",
     href: "/features#inventory",
     image: "/images/inventory.jpg",
   },
   {
+    icon: FileText,
+    name: "Sales",
+    desc: "Quotations, orders, invoices, and returns — one connected flow from quote to cash.",
+    href: "/features#sales",
+    image: "/images/trading.jpg",
+  },
+  {
+    icon: Truck,
+    name: "Purchase",
+    desc: "Purchase orders, goods receipt, and supplier invoices, matched automatically.",
+    href: "/features#purchase",
+    image: "/images/fmcg.jpg",
+  },
+  {
     icon: CreditCard,
-    name: "Finance & Accounting",
-    desc: "Multi-currency invoicing, automated reconciliation, real-time P&L, and GST/VAT compliance.",
+    name: "Finance",
+    desc: "Full double-entry bookkeeping, multi-currency, trial balance, P&L, and balance sheet — built in, not bolted on.",
     href: "/features#finance",
     image: "/images/finance.jpg",
   },
   {
-    icon: Users,
-    name: "HR & Payroll",
-    desc: "Employee lifecycle management, automated payroll with tax calculations, and self-service portals.",
-    href: "/features#hr",
-    image: "/images/hr.jpg",
-  },
-  {
-    icon: Settings,
-    name: "Production Planning",
-    desc: "Bill of materials, work orders, shop-floor tracking, and quality control checkpoints.",
-    href: "/features#production",
-    image: "/images/production.jpg",
-  },
-  {
     icon: BarChart3,
-    name: "Sales & CRM",
-    desc: "Visual pipeline management, lead scoring, quote generation, and customer health dashboards.",
-    href: "/features#crm",
-    image: "/images/sales.jpg",
-  },
-  {
-    icon: Shield,
-    name: "Compliance & Reporting",
-    desc: "Role-based access, immutable audit trails, 50+ built-in reports, and regulatory tooling.",
-    href: "/features#compliance",
-    image: "/images/compliance.jpg",
+    name: "Reports",
+    desc: "Real-time reports across sales, purchase, inventory, and finance — no manual spreadsheets.",
+    href: "/features#reports",
+    image: "/images/reporting.jpg",
   },
 ];
 

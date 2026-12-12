@@ -6,10 +6,10 @@ const items = [
   {
     icon: Database,
     image: "/images/fragmented-data.jpg",
-    problem: "Fragmented data across departments",
-    solution: "Unified real-time dashboard",
+    problem: "The internet drops — and so does your till",
+    solution: "Offline-first, always",
     solutionDesc:
-      "All modules share a single data layer — finance, inventory, HR, and sales update in real time so every team works from the same numbers.",
+      "Sales, stock, and purchases keep working with no connection. Everything syncs automatically the moment you're back online — no lost sales, no re-entry.",
   },
   {
     icon: Clock,
@@ -17,15 +17,15 @@ const items = [
     problem: "Manual reporting taking days",
     solution: "Automated reports in minutes",
     solutionDesc:
-      "LiteLink generates P&Ls, inventory reports, and payroll summaries automatically. Month-end close drops from 5 days to under 2 hours.",
+      "LiteLink generates P&Ls, stock reports, and sales summaries automatically — no spreadsheets, no end-of-month scramble.",
   },
   {
     icon: ShieldCheck,
     image: "/images/compliance.jpg",
-    problem: "Compliance gaps in regulated industries",
-    solution: "Built-in audit trails",
+    problem: "New e-invoicing mandates in Zambia & DRC",
+    solution: "Built for compliance",
     solutionDesc:
-      "Every create, update, and delete is logged immutably. FSSAI, GST, and sector-specific compliance rules are baked in — not bolted on.",
+      "ZRA Smart Invoice (Zambia) and DGI e-invoicing (DRC) compliance, wired into your sales flow — not a separate system to manage on the side.",
   },
 ];
 
@@ -37,7 +37,7 @@ export const PainSolution = () => (
           <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">Why LiteLink</p>
           <h2 className="text-3xl md:text-4xl font-bold mb-4">From problem to solution</h2>
           <p className="text-muted-foreground text-lg">
-            The pains every Indian business knows — and exactly how LiteLink solves them.
+            The pains every Zambia & DRC retail and wholesale business knows — and exactly how LiteLink solves them.
           </p>
         </div>
       </ScrollReveal>

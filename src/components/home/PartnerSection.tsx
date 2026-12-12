@@ -7,17 +7,17 @@ const pillars = [
   {
     icon: Layers,
     title: "Implementation",
-    desc: "Rigvedam's certified consultants handle full ERP deployment — from data migration to go-live, with zero disruption to your operations.",
+    desc: "Get set up fast — data import, configuration, and a working system in days, not weeks.",
   },
   {
     icon: GraduationCap,
     title: "Training",
-    desc: "Role-based training programmes for every team, delivered onsite in your preferred language. Your staff are productive from day one.",
+    desc: "Role-based training for your team, so everyone from the till to the back office knows exactly what to do from day one.",
   },
   {
     icon: Headphones,
     title: "Ongoing Support",
-    desc: "SLA-backed support with a named account manager, rapid escalation paths, and proactive health-check reviews every quarter.",
+    desc: "WhatsApp, email, and phone support when you need it — a real person, not a ticket queue.",
   },
 ];
 
@@ -26,13 +26,13 @@ export const PartnerSection = () => (
     <div className="container">
       <ScrollReveal>
         <div className="text-center max-w-2xl mx-auto mb-14">
-          <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">Our Partner</p>
+          <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">Partner With Us</p>
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            In Partnership with Rigvedam Solutions
+            Become a LiteLink Implementation Partner
           </h2>
           <p className="text-muted-foreground text-lg">
-            LiteLink is delivered through Rigvedam Solutions — a dedicated implementation and support
-            partner that ensures every deployment succeeds.
+            We're recruiting local accounting firms and IT consultancies in Zambia and DRC to implement
+            and support LiteLink for their clients — with margin on signup and ongoing support revenue.
           </p>
         </div>
       </ScrollReveal>

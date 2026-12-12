@@ -18,9 +18,10 @@ const EMAILJS_PUBLIC_KEY  = "yvoTstHmfHmoJaocm";
 const ease = [0.16, 1, 0.3, 1] as const;
 
 const contactItems = [
-  { icon: Mail, label: "Email", value: "ac4548817@gmail.com" },
-  { icon: Phone, label: "Phone", value: "+91 9528085" },
-  { icon: MapPin, label: "Office", value: "India · Dubai · Africa" },
+  { icon: Mail, label: "Email", value: "info@litelinkerp.com" },
+  { icon: Phone, label: "WhatsApp", value: "+971 50 221 5364" },
+  { icon: Phone, label: "Phone", value: "+91 89535 89055" },
+  { icon: MapPin, label: "Office", value: "Serving Zambia & DRC" },
 ];
 
 const Contact = () => {
@@ -52,10 +53,10 @@ const Contact = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Contact Us — Book a Demo | LiteLink ERP by Rigvedam Solutions</title>
+        <title>Contact Us — Book a Demo | LiteLink ERP</title>
         <meta name="description" content="Book a demo, ask about pricing, or get migration help. Contact the LiteLink ERP team — we respond within one business day." />
         <meta property="og:title" content="Contact LiteLink ERP | Book a Demo" />
-        <meta property="og:url" content="https://erp-chi-plum.vercel.app/contact" />
+        <meta property="og:url" content="https://www.litelinkerp.com/contact" />
       </Helmet>
       <Navbar />
 
@@ -119,11 +120,11 @@ const Contact = () => {
                   </div>
                   <div>
                     <label className="text-sm font-medium mb-1.5 block">Work email</label>
-                    <Input required name="from_email" type="email" placeholder="sara@company.com" className="rounded-lg" />
+                    <Input required name="from_email" type="email" placeholder="you@yourshop.com" className="rounded-lg" />
                   </div>
                   <div>
                     <label className="text-sm font-medium mb-1.5 block">Company</label>
-                    <Input required name="company" placeholder="Meridian Labs" className="rounded-lg" />
+                    <Input required name="company" placeholder="Your Business Name" className="rounded-lg" />
                   </div>
                   <div>
                     <label className="text-sm font-medium mb-1.5 block">How can we help?</label>

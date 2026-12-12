@@ -7,31 +7,28 @@ import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/Scroll
 import { MapPin } from "lucide-react";
 
 const locations = [
-  { city: "Zambia", region: "Southern Africa", flag: "🇿🇲" },
-  { city: "Kinshasa", region: "DR Congo", flag: "🇨🇩" },
-  { city: "Nigeria", region: "West Africa", flag: "🇳🇬" },
-  { city: "Uganda", region: "East Africa", flag: "🇺🇬" },
-  { city: "Dubai", region: "United Arab Emirates", flag: "🇦🇪" },
-  { city: "India", region: "South Asia", flag: "🇮🇳" },
+  { city: "Zambia", region: "Lusaka & nationwide", flag: "🇿🇲" },
+  { city: "DR Congo", region: "Kinshasa & Lubumbashi", flag: "🇨🇩" },
 ];
 
 const Solutions = () => (
   <div className="min-h-screen">
     <Helmet>
-      <title>Industry Solutions | LiteLink ERP by Rigvedam Solutions</title>
-      <meta name="description" content="LiteLink ERP industry solutions for FMCG, Chemical, Plastic, Pharmaceuticals, Trading, Engineering, Process Manufacturing, and Education — built for Indian industry." />
-      <meta property="og:title" content="Industry Solutions | LiteLink ERP" />
-      <meta property="og:url" content="https://erp-chi-plum.vercel.app/solutions" />
+      <title>Solutions for Retail & Wholesale | LiteLink ERP</title>
+      <meta name="description" content="LiteLink ERP solutions for retail shops and wholesale/distribution businesses in Zambia and DRC — offline-first POS, inventory, sales, purchase, and finance." />
+      <meta property="og:title" content="Solutions for Retail & Wholesale | LiteLink ERP" />
+      <meta property="og:url" content="https://www.litelinkerp.com/solutions" />
     </Helmet>
     <Navbar />
 
     <section className="py-24 md:py-32 bg-gradient-hero bg-gradient-mesh">
       <div className="container max-w-3xl">
         <ScrollReveal>
-          <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">Industry Solutions</p>
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">ERP built for your industry</h1>
+          <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">Solutions</p>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Built for your business, not generic software</h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            Pre-configured modules tailored to the real workflows and compliance needs of each sector — ready to deploy out of the box.
+            Whether you run a single shop or a multi-location distribution business, LiteLink is
+            configured for how retail and wholesale actually work in Zambia and DRC.
           </p>
         </ScrollReveal>
       </div>
@@ -39,20 +36,20 @@ const Solutions = () => (
 
     <IndustrySolutions />
 
-    {/* Global Presence */}
+    {/* Where we serve */}
     <section className="py-24 md:py-32 bg-surface-sunken">
       <div className="container">
         <ScrollReveal>
           <div className="text-center max-w-2xl mx-auto mb-12">
-            <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">Global Reach</p>
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Where we operate</h2>
+            <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">Where We Serve</p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Zambia & DRC</h2>
             <p className="text-muted-foreground text-lg">
-              Local expertise, global standards — serving businesses across Africa, the Middle East, and Asia.
+              Built specifically for these two markets — not adapted from somewhere else.
             </p>
           </div>
         </ScrollReveal>
 
-        <StaggerContainer className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <StaggerContainer className="grid grid-cols-2 gap-4 max-w-md mx-auto">
           {locations.map((loc) => (
             <StaggerItem key={loc.city}>
               <div className="rounded-xl border border-border bg-card p-5 text-center shadow-soft hover:shadow-card-hover transition-shadow duration-300">

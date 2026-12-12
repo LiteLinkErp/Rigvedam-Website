@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Clock, Users, Headphones, MapPin, Award, Shield } from "lucide-react";
+import { ArrowRight, CheckCircle2, WifiOff, Coins, ShieldCheck, MessageCircle, Shield } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ScrollReveal";
@@ -8,62 +8,54 @@ import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/Scroll
 const timeline = [
   {
     step: "01",
-    title: "Discovery",
-    desc: "Our DRC team conducts an onsite business analysis workshop to map your current workflows, pain points, and ERP requirements.",
-    duration: "1–2 weeks",
+    title: "Tell us about your business",
+    desc: "A short conversation (by WhatsApp, call, or the contact form) about how many locations you run, what you sell, and what you're using today.",
+    duration: "Same day",
   },
   {
     step: "02",
-    title: "Setup & Configuration",
-    desc: "We configure LiteLink to your specific industry and business rules, migrate your existing data, and set up user roles.",
-    duration: "2–4 weeks",
+    title: "Set up & configuration",
+    desc: "We help you configure LiteLink for your business — currencies, tax groups, product catalog, and user accounts.",
+    duration: "A few days",
   },
   {
     step: "03",
-    title: "Training",
-    desc: "Role-based training sessions delivered onsite in your preferred language — covering every department from finance to operations.",
-    duration: "1–2 weeks",
+    title: "Free 30-day trial",
+    desc: "Run your business on LiteLink with no cost and no credit card required, so you can see it working with your own data before you decide.",
+    duration: "30 days",
   },
   {
     step: "04",
-    title: "Go-Live",
-    desc: "Supervised go-live with our team onsite for the first week — monitoring, troubleshooting, and ensuring smooth adoption.",
-    duration: "1 week",
-  },
-  {
-    step: "05",
-    title: "Ongoing Support",
-    desc: "SLA-backed support continues after go-live with a dedicated account manager, quarterly health checks, and proactive updates.",
+    title: "Go live",
+    desc: "Switch over fully once you're confident — we're reachable throughout to help with anything that comes up.",
     duration: "Ongoing",
   },
 ];
 
-const slas = [
-  { icon: Clock, title: "4-hour response", desc: "For critical issues affecting business operations." },
-  { icon: CheckCircle2, title: "24-hour resolution", desc: "Target resolution time for high-priority tickets." },
-  { icon: Users, title: "Named team", desc: "A dedicated account manager and support engineer." },
-  { icon: Headphones, title: "Multi-channel support", desc: "Phone, WhatsApp, email, and ticketing portal." },
-  { icon: MapPin, title: "Onsite availability", desc: "DGI facility support available across India." },
-  { icon: Award, title: "Quarterly reviews", desc: "Proactive platform health and optimisation reviews." },
+const builtIn = [
+  { icon: WifiOff, title: "Offline-first", desc: "POS, inventory, sales, and purchase keep working with no connection, and sync automatically once you're back online." },
+  { icon: Coins, title: "Multi-currency", desc: "USD, CDF, and ZMW with real exchange-rate tracking across base, local, and party currency." },
+  { icon: ShieldCheck, title: "E-invoicing compliance", desc: "ZRA Smart Invoice (Zambia) and DGI e-invoicing (DRC) built into your normal Sales Invoice flow." },
+  { icon: MessageCircle, title: "WhatsApp-first support", desc: "Reach a real person on WhatsApp, email, or phone — no ticket queue to wait in." },
 ];
 
 const DRC = () => (
   <div className="min-h-screen">
     <Helmet>
-      <title>DRC Solution — Onsite ERP Support | LiteLink ERP by Rigvedam Solutions</title>
+      <title>LiteLink ERP for Zambia & DRC</title>
       <meta
         name="description"
-        content="LiteLink DRC solution — powered by DGI onsite facility support from India. Dedicated implementation, local-language training, and SLA-backed support for your ERP deployment."
+        content="LiteLink ERP is built specifically for Zambia and DRC retail and wholesale businesses — offline-first, multi-currency, and ready for ZRA Smart Invoice and DGI e-invoicing compliance."
       />
       <meta
         property="og:title"
-        content="DRC Solution — On-Ground ERP Support | LiteLink ERP"
+        content="LiteLink ERP for Zambia & DRC"
       />
       <meta
         property="og:description"
-        content="DGI onsite facility support, dedicated implementation teams, and SLA-backed ERP support across India, Dubai, and Africa."
+        content="Offline-first ERP and POS, multi-currency, and e-invoicing compliance for Zambia and DRC retail and wholesale businesses."
       />
-      <meta property="og:url" content="https://erp-chi-plum.vercel.app/drc" />
+      <meta property="og:url" content="https://www.litelinkerp.com/drc" />
     </Helmet>
 
     <Navbar />
@@ -76,28 +68,61 @@ const DRC = () => (
       <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-white/5 -translate-y-1/3 translate-x-1/4 pointer-events-none" />
       <div className="container relative max-w-3xl">
         <ScrollReveal>
-          <p className="text-sm font-semibold text-[#F59E0B] mb-4 uppercase tracking-wider">DRC Solution</p>
+          <p className="text-sm font-semibold text-[#F59E0B] mb-4 uppercase tracking-wider">Zambia & DRC</p>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-5 leading-tight">
-            On-Ground Support,
-            <br />Wherever You Are
+            Built For This Market,
+            <br />Not Adapted To It
           </h1>
           <p className="text-lg text-white/75 leading-relaxed mb-8 max-w-2xl">
-            LiteLink's DRC solution — powered by DGI onsite facility support from India — puts a
-            dedicated team at your location from day one. Rapid deployment, local-language training,
-            and a support partner that genuinely knows your business.
+            LiteLink ERP was designed from the start for Zambia and DRC's retail and wholesale
+            businesses — not retrofitted from software built somewhere else. Offline-first,
+            multi-currency, and ready for the new e-invoicing requirements in both countries.
           </p>
           <Link
-            to="/contact?type=drc"
+            to="/contact"
             className="inline-flex items-center gap-2 bg-[#F59E0B] hover:bg-[#D97706] text-white font-semibold px-7 py-3.5 rounded-full transition-colors shadow-lg"
           >
-            Talk to our DRC team <ArrowRight size={16} />
+            Talk to us <ArrowRight size={16} />
           </Link>
         </ScrollReveal>
       </div>
     </section>
 
-    {/* Process timeline */}
+    {/* What's built in */}
     <section className="py-20 md:py-28 bg-white">
+      <div className="container">
+        <ScrollReveal>
+          <div className="text-center max-w-2xl mx-auto mb-14">
+            <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">
+              What's built in
+            </p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              The realities of this market, handled
+            </h2>
+            <p className="text-muted-foreground text-lg">
+              Not bolted-on add-ons — these are first-class features of the product.
+            </p>
+          </div>
+        </ScrollReveal>
+
+        <StaggerContainer className="grid sm:grid-cols-2 gap-5 max-w-3xl mx-auto">
+          {builtIn.map((b) => (
+            <StaggerItem key={b.title}>
+              <div className="rounded-2xl border border-border bg-card p-6 shadow-soft h-full">
+                <div className="h-10 w-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
+                  <b.icon size={20} />
+                </div>
+                <h3 className="font-bold mb-1.5">{b.title}</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">{b.desc}</p>
+              </div>
+            </StaggerItem>
+          ))}
+        </StaggerContainer>
+      </div>
+    </section>
+
+    {/* Getting started timeline */}
+    <section className="py-20 md:py-28 bg-slate-50">
       <div className="container">
         <ScrollReveal>
           <div className="text-center max-w-2xl mx-auto mb-14">
@@ -105,11 +130,8 @@ const DRC = () => (
               How it works
             </p>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              From first meeting to full go-live
+              From first message to live, free to try
             </h2>
-            <p className="text-muted-foreground text-lg">
-              A structured, proven process that puts our DRC team on the ground with you at every stage.
-            </p>
           </div>
         </ScrollReveal>
 
@@ -141,39 +163,6 @@ const DRC = () => (
       </div>
     </section>
 
-    {/* SLA commitments */}
-    <section className="py-20 md:py-28 bg-slate-50">
-      <div className="container">
-        <ScrollReveal>
-          <div className="text-center max-w-2xl mx-auto mb-14">
-            <p className="text-sm font-semibold text-primary mb-3 uppercase tracking-wider">
-              SLA commitments
-            </p>
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Support you can hold us to
-            </h2>
-            <p className="text-muted-foreground text-lg">
-              Our DRC support agreement includes contractual SLAs backed by Rigvedam Solutions.
-            </p>
-          </div>
-        </ScrollReveal>
-
-        <StaggerContainer className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-4xl mx-auto">
-          {slas.map((s) => (
-            <StaggerItem key={s.title}>
-              <div className="rounded-2xl border border-border bg-white p-6 shadow-soft h-full">
-                <div className="h-10 w-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                  <s.icon size={20} />
-                </div>
-                <h3 className="font-bold mb-1.5">{s.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
-              </div>
-            </StaggerItem>
-          ))}
-        </StaggerContainer>
-      </div>
-    </section>
-
     {/* CTA */}
     <section className="py-20 bg-white">
       <div className="container text-center">
@@ -181,21 +170,20 @@ const DRC = () => (
           <div className="flex items-center justify-center gap-2 mb-4">
             <Shield size={18} className="text-primary" />
             <p className="text-sm font-semibold text-primary uppercase tracking-wider">
-              In partnership with Rigvedam Solutions
+              By Rigvedam Innovations
             </p>
           </div>
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Ready to deploy with full DRC support?
+            Ready to see it on your own business?
           </h2>
           <p className="text-muted-foreground text-lg mb-8 max-w-lg mx-auto">
-            Talk to our DRC team today. We'll walk you through the process and put together a
-            deployment plan tailored to your business.
+            Start your free 30-day trial, or talk to us first — we'll walk you through it.
           </p>
           <Link
-            to="/contact?type=drc"
+            to="/contact"
             className="inline-flex items-center gap-2 bg-[#F59E0B] hover:bg-[#D97706] text-white font-semibold px-7 py-3.5 rounded-full transition-colors shadow-lg"
           >
-            Talk to our DRC team <ArrowRight size={16} />
+            Talk to us <ArrowRight size={16} />
           </Link>
         </ScrollReveal>
       </div>

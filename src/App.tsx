@@ -35,9 +35,11 @@ const ScrollToTop = () => {
   return null;
 };
 
+const WHATSAPP_NUMBER = "971502215364";
+
 const WhatsAppButton = () => (
   <a
-    href="https://wa.me/91XXXXXXXXXX"
+    href={`https://wa.me/${WHATSAPP_NUMBER}`}
     target="_blank"
     rel="noopener noreferrer"
     className="fixed bottom-6 right-6 z-50 bg-green-500 text-white rounded-full p-3.5 shadow-lg hover:bg-green-600 transition-colors"

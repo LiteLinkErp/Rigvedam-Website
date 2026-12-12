@@ -5,13 +5,13 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 const sections = [
   {
     title: "1. Acceptance of terms",
-    body: `By accessing or using the RigVedam platform ("Service"), you agree to be bound by these Terms of Service ("Terms"). If you are using the Service on behalf of a company or other legal entity, you represent that you have the authority to bind that entity to these Terms.
+    body: `By accessing or using the LiteLink platform ("Service"), you agree to be bound by these Terms of Service ("Terms"). If you are using the Service on behalf of a company or other legal entity, you represent that you have the authority to bind that entity to these Terms.
 
 If you do not agree to these Terms, you may not use the Service.`,
   },
   {
     title: "2. Description of service",
-    body: `RigVedam Solutions provides a cloud-based Enterprise Resource Planning (ERP) platform that includes modules for finance and accounting, inventory and warehousing, human resources and payroll, sales and CRM, project management, manufacturing, compliance, and related business services.
+    body: `Rigvedam Innovations provides LiteLink ERP, a cloud-based Enterprise Resource Planning platform that includes modules for point of sale, inventory, sales, purchase, finance, and reporting.
 
 We reserve the right to modify, suspend, or discontinue any part of the Service at any time with reasonable notice to you.`,
   },
@@ -54,7 +54,7 @@ We reserve the right to terminate accounts that violate these restrictions witho
   },
   {
     title: "6. Your data",
-    body: `You retain ownership of all data you input into the RigVedam platform ("Customer Data"). You grant us a limited licence to process Customer Data solely to provide and improve the Service.
+    body: `You retain ownership of all data you input into the LiteLink platform ("Customer Data"). You grant us a limited licence to process Customer Data solely to provide and improve the Service.
 
 We will:
 • Never sell your Customer Data to third parties.
@@ -66,7 +66,7 @@ You are responsible for ensuring that your use of the Service and the data you i
   },
   {
     title: "7. Intellectual property",
-    body: `The Service, including its software, design, trademarks, and content, is owned by RigVedam Solutions and protected by intellectual property laws. These Terms do not grant you any rights to use RigVedam's trademarks, logos, or branding.
+    body: `The Service, including its software, design, trademarks, and content, is owned by Rigvedam Innovations and protected by intellectual property laws. These Terms do not grant you any rights to use LiteLink's trademarks, logos, or branding.
 
 We may use your company name and logo in our customer lists and marketing materials unless you opt out by contacting us.`,
   },
@@ -82,7 +82,7 @@ Service credits are available for SLA breaches. Contact support@rigvedam.com to 
   },
   {
     title: "9. Limitation of liability",
-    body: `To the maximum extent permitted by law, RigVedam Solutions shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or goodwill, arising from your use of the Service.
+    body: `To the maximum extent permitted by law, Rigvedam Innovations shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or goodwill, arising from your use of the Service.
 
 Our total liability to you for any claim arising out of or relating to these Terms or the Service shall not exceed the amount you paid to us in the 12 months preceding the claim.
 
@@ -101,7 +101,7 @@ Nothing in these Terms limits liability for death or personal injury caused by n
     body: `For questions about these Terms, contact us at:
 
 Email: legal@rigvedam.com
-Address: RigVedam Solutions, India · Dubai · Africa`,
+Address: Rigvedam Innovations — Serving Zambia & DRC`,
   },
 ];
 
@@ -123,7 +123,7 @@ const Terms = () => (
       <div className="container max-w-3xl">
         <ScrollReveal>
           <p className="text-muted-foreground leading-relaxed mb-12">
-            These Terms of Service govern your access to and use of RigVedam Solutions' platform and services. Please read them carefully before using our product.
+            These Terms of Service govern your access to and use of Rigvedam Innovations' platform and services. Please read them carefully before using our product.
           </p>
         </ScrollReveal>
         <div className="space-y-12">
