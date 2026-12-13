@@ -8,12 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Mail, MapPin, Phone, CheckCircle, Loader2 } from "lucide-react";
 import { useState, useRef } from "react";
 import { toast } from "sonner";
-import emailjs from "@emailjs/browser";
 import { motion, AnimatePresence } from "framer-motion";
-
-const EMAILJS_SERVICE_ID  = "service_px22m4k";
-const EMAILJS_TEMPLATE_ID = "template_kw6hjzl";
-const EMAILJS_PUBLIC_KEY  = "yvoTstHmfHmoJaocm";
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
@@ -29,25 +24,37 @@ const Contact = () => {
   const [sent, setSent] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formRef.current) return;
     setLoading(true);
 
-    emailjs
-      .sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, formRef.current, {
-        publicKey: EMAILJS_PUBLIC_KEY,
-      })
-      .then(() => {
-        setSent(true);
-        toast.success("Message sent! We'll get back to you within 24 hours.");
-        formRef.current?.reset();
-        setTimeout(() => setSent(false), 4000);
-      })
-      .catch(() => {
-        toast.error("Something went wrong. Please try again or email us directly.");
-      })
-      .finally(() => setLoading(false));
+    const data = new FormData(formRef.current);
+    const payload = {
+      first_name: String(data.get("first_name") ?? ""),
+      last_name: String(data.get("last_name") ?? ""),
+      from_email: String(data.get("from_email") ?? ""),
+      company: String(data.get("company") ?? ""),
+      message: String(data.get("message") ?? ""),
+    };
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error("Request failed");
+
+      setSent(true);
+      toast.success("Message sent! We'll get back to you within 24 hours.");
+      formRef.current?.reset();
+      setTimeout(() => setSent(false), 4000);
+    } catch {
+      toast.error("Something went wrong. Please try again or email us directly.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
