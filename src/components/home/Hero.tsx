@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, TrendingUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
+import { APP_REGISTER_URL } from "@/lib/app-links";
 
 const moduleTags = ["POS", "Inventory", "Sales", "Purchase", "Finance", "Multi-Currency", "Offline Sync"];
 
@@ -78,9 +79,9 @@ export const Hero = () => (
                 className="bg-[#F59E0B] hover:bg-[#D97706] text-white border-0 font-semibold shadow-lg"
                 asChild
               >
-                <Link to="/contact">
+                <a href={APP_REGISTER_URL} target="_blank" rel="noopener noreferrer">
                   Start Free Trial <ArrowRight size={18} />
-                </Link>
+                </a>
               </Button>
             </motion.div>
             <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>

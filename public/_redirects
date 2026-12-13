@@ -1,0 +1,8 @@
+# Send visitors straight into the real LiteLink ERP app for sign-in/registration.
+# These are external redirects (change the address bar) -- see the session notes
+# for the alternative same-domain Worker-proxy approach if that's ever wanted instead.
+/login     https://sakal-erp.mtyagi84.workers.dev/#/login     302
+/register  https://sakal-erp.mtyagi84.workers.dev/#/register  302
+
+# SPA fallback -- keep this LAST so the two rules above still take priority.
+/*         /index.html   200

@@ -11,6 +11,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { APP_REGISTER_URL } from "@/lib/app-links";
 
 const plans = [
   {
@@ -19,6 +20,8 @@ const plans = [
     period: "/mo",
     desc: "For a single-location shop.",
     cta: "Start Free Trial",
+    href: APP_REGISTER_URL,
+    external: true,
     variant: "outline" as const,
     features: [
       "1-2 users",
@@ -35,6 +38,8 @@ const plans = [
     period: "/mo",
     desc: "For multi-location retailers & small wholesalers.",
     cta: "Start Free Trial",
+    href: APP_REGISTER_URL,
+    external: true,
     variant: "gradient" as const,
     popular: true,
     features: [
@@ -52,6 +57,8 @@ const plans = [
     period: "",
     desc: "For multi-entity distributors with complex needs.",
     cta: "Contact Sales",
+    href: "/contact",
+    external: false,
     variant: "outline" as const,
     features: [
       "Unlimited users & locations",
@@ -118,7 +125,11 @@ const Pricing = () => (
                   ))}
                 </ul>
                 <Button variant={p.variant} size="lg" className="w-full" asChild>
-                  <Link to="/contact">{p.cta}</Link>
+                  {p.external ? (
+                    <a href={p.href} target="_blank" rel="noopener noreferrer">{p.cta}</a>
+                  ) : (
+                    <Link to={p.href}>{p.cta}</Link>
+                  )}
                 </Button>
               </div>
             </StaggerItem>

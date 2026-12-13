@@ -7,6 +7,7 @@ import {
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { APP_LOGIN_URL } from "@/lib/app-links";
 
 const industryLinks = [
   { label: "Retail Shops", href: "/solutions/retail", icon: Store },
@@ -170,7 +171,7 @@ export const Navbar = () => {
           {/* Desktop CTAs */}
           <div className="hidden md:flex items-center gap-2">
             <Button variant="outline" size="sm" asChild>
-              <Link to="/contact">Sign In</Link>
+              <a href={APP_LOGIN_URL} target="_blank" rel="noopener noreferrer">Sign In</a>
             </Button>
             <motion.div whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}>
               <Button
@@ -304,7 +305,7 @@ export const Navbar = () => {
 
             <div className="p-4 border-t border-border space-y-2">
               <Button variant="outline" size="lg" className="w-full" asChild>
-                <Link to="/contact" onClick={() => setMobileOpen(false)}>Sign In</Link>
+                <a href={APP_LOGIN_URL} target="_blank" rel="noopener noreferrer" onClick={() => setMobileOpen(false)}>Sign In</a>
               </Button>
               <Button
                 size="lg"

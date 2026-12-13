@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Check, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ScrollReveal";
+import { APP_REGISTER_URL } from "@/lib/app-links";
 
 const plans = [
   {
@@ -11,7 +12,8 @@ const plans = [
     desc: "For a single-location shop.",
     features: ["1-2 users", "POS + Inventory", "Core Sales & Purchase", "Email support"],
     cta: "Start Free Trial",
-    href: "/contact",
+    href: APP_REGISTER_URL,
+    external: true,
     highlight: false,
   },
   {
@@ -21,7 +23,8 @@ const plans = [
     desc: "For multi-location retailers & wholesalers.",
     features: ["Up to 5 users, 3 locations", "Full Sales + Purchase + Inventory + Finance", "Multi-currency", "Priority support"],
     cta: "Start Free Trial",
-    href: "/contact",
+    href: APP_REGISTER_URL,
+    external: true,
     highlight: true,
     badge: "Most Popular",
   },
@@ -33,6 +36,7 @@ const plans = [
     features: ["Unlimited users & locations", "Multi-entity accounting", "Dedicated account manager", "Priority SLA"],
     cta: "Contact Sales",
     href: "/contact",
+    external: false,
     highlight: false,
   },
 ];
@@ -91,16 +95,31 @@ export const PricingTeaser = () => (
                   ))}
                 </ul>
                 <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
-                  <Link
-                    to={p.href}
-                    className={`block w-full text-center py-2.5 rounded-full text-sm font-semibold transition-colors ${
-                      p.highlight
-                        ? "bg-[#F59E0B] hover:bg-[#D97706] text-white"
-                        : "border border-border hover:bg-slate-50 text-slate-700"
-                    }`}
-                  >
-                    {p.cta}
-                  </Link>
+                  {p.external ? (
+                    <a
+                      href={p.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`block w-full text-center py-2.5 rounded-full text-sm font-semibold transition-colors ${
+                        p.highlight
+                          ? "bg-[#F59E0B] hover:bg-[#D97706] text-white"
+                          : "border border-border hover:bg-slate-50 text-slate-700"
+                      }`}
+                    >
+                      {p.cta}
+                    </a>
+                  ) : (
+                    <Link
+                      to={p.href}
+                      className={`block w-full text-center py-2.5 rounded-full text-sm font-semibold transition-colors ${
+                        p.highlight
+                          ? "bg-[#F59E0B] hover:bg-[#D97706] text-white"
+                          : "border border-border hover:bg-slate-50 text-slate-700"
+                      }`}
+                    >
+                      {p.cta}
+                    </Link>
+                  )}
                 </motion.div>
               </div>
             </motion.div>
