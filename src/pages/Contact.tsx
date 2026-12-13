@@ -47,11 +47,10 @@ const Contact = () => {
       if (!res.ok) throw new Error("Request failed");
 
       setSent(true);
-      toast.success("Message sent! We'll get back to you within 24 hours.");
+      toast.success("Message sent! We'll get back to you within 24 hours.", { duration: 6000 });
       formRef.current?.reset();
-      setTimeout(() => setSent(false), 4000);
     } catch {
-      toast.error("Something went wrong. Please try again or email us directly.");
+      toast.error("Something went wrong. Please try again or email us directly.", { duration: 6000 });
     } finally {
       setLoading(false);
     }
@@ -108,88 +107,100 @@ const Contact = () => {
 
             {/* Right: form */}
             <ScrollReveal direction="right">
-              <form
-                ref={formRef}
-                onSubmit={handleSubmit}
-                className="rounded-2xl border border-border bg-card p-8 shadow-medium"
-              >
-                <h2 className="text-lg font-semibold mb-6">Book a demo</h2>
-                <div className="space-y-4">
-                  <div className="grid sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="text-sm font-medium mb-1.5 block">First name</label>
-                      <Input required name="first_name" placeholder="Sara" className="rounded-lg" />
-                    </div>
-                    <div>
-                      <label className="text-sm font-medium mb-1.5 block">Last name</label>
-                      <Input required name="last_name" placeholder="Lindqvist" className="rounded-lg" />
-                    </div>
-                  </div>
-                  <div>
-                    <label className="text-sm font-medium mb-1.5 block">Work email</label>
-                    <Input required name="from_email" type="email" placeholder="you@yourshop.com" className="rounded-lg" />
-                  </div>
-                  <div>
-                    <label className="text-sm font-medium mb-1.5 block">Company</label>
-                    <Input required name="company" placeholder="Your Business Name" className="rounded-lg" />
-                  </div>
-                  <div>
-                    <label className="text-sm font-medium mb-1.5 block">How can we help?</label>
-                    <Textarea
-                      required
-                      name="message"
-                      placeholder="Tell us about your team size, current tools, and what you're looking for…"
-                      className="rounded-lg min-h-[100px]"
-                    />
-                  </div>
-
-                  <motion.button
-                    type="submit"
-                    disabled={loading || sent}
-                    whileHover={!loading && !sent ? { scale: 1.02 } : {}}
-                    whileTap={!loading && !sent ? { scale: 0.98 } : {}}
-                    transition={{ duration: 0.15 }}
-                    className="w-full py-3 px-6 rounded-lg font-semibold text-sm bg-gradient-to-r from-[#1E1B4B] to-[#4F46E5] text-white shadow-md disabled:opacity-70 transition-opacity flex items-center justify-center gap-2"
+              <AnimatePresence mode="wait" initial={false}>
+                {sent ? (
+                  <motion.div
+                    key="success"
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.96 }}
+                    transition={{ duration: 0.25, ease }}
+                    className="rounded-2xl border-2 border-green-500/30 bg-green-50 p-10 shadow-medium text-center"
                   >
-                    <AnimatePresence mode="wait" initial={false}>
-                      {sent ? (
-                        <motion.span
-                          key="sent"
-                          initial={{ opacity: 0, scale: 0.8 }}
-                          animate={{ opacity: 1, scale: 1 }}
-                          exit={{ opacity: 0, scale: 0.8 }}
-                          className="flex items-center gap-2"
-                        >
-                          <CheckCircle size={16} className="text-green-300" />
-                          Message Sent!
-                        </motion.span>
-                      ) : loading ? (
-                        <motion.span
-                          key="loading"
-                          initial={{ opacity: 0 }}
-                          animate={{ opacity: 1 }}
-                          exit={{ opacity: 0 }}
-                          className="flex items-center gap-2"
-                        >
-                          <Loader2 size={16} className="animate-spin" />
-                          Sending…
-                        </motion.span>
-                      ) : (
-                        <motion.span
-                          key="idle"
-                          initial={{ opacity: 0 }}
-                          animate={{ opacity: 1 }}
-                          exit={{ opacity: 0 }}
-                        >
-                          Send Message
-                        </motion.span>
-                      )}
-                    </AnimatePresence>
-                  </motion.button>
+                    <motion.div
+                      initial={{ scale: 0 }}
+                      animate={{ scale: 1 }}
+                      transition={{ delay: 0.1, duration: 0.35, ease }}
+                      className="h-16 w-16 rounded-full bg-green-500 text-white flex items-center justify-center mx-auto mb-5"
+                    >
+                      <CheckCircle size={32} />
+                    </motion.div>
+                    <h2 className="text-2xl font-bold text-green-900 mb-2">Message Sent!</h2>
+                    <p className="text-green-800/80 mb-8">
+                      Thanks for reaching out — we'll get back to you within one business day.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => setSent(false)}
+                      className="inline-flex items-center justify-center py-2.5 px-6 rounded-lg font-semibold text-sm border border-green-600/30 text-green-800 hover:bg-green-100 transition-colors"
+                    >
+                      Send another message
+                    </button>
+                  </motion.div>
+                ) : (
+                  <motion.form
+                    key="form"
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.96 }}
+                    transition={{ duration: 0.25, ease }}
+                    ref={formRef}
+                    onSubmit={handleSubmit}
+                    className="rounded-2xl border border-border bg-card p-8 shadow-medium"
+                  >
+                    <h2 className="text-lg font-semibold mb-6">Book a demo</h2>
+                    <div className="space-y-4">
+                      <div className="grid sm:grid-cols-2 gap-4">
+                        <div>
+                          <label className="text-sm font-medium mb-1.5 block">First name</label>
+                          <Input required name="first_name" placeholder="Sara" className="rounded-lg" />
+                        </div>
+                        <div>
+                          <label className="text-sm font-medium mb-1.5 block">Last name</label>
+                          <Input required name="last_name" placeholder="Lindqvist" className="rounded-lg" />
+                        </div>
+                      </div>
+                      <div>
+                        <label className="text-sm font-medium mb-1.5 block">Work email</label>
+                        <Input required name="from_email" type="email" placeholder="you@yourshop.com" className="rounded-lg" />
+                      </div>
+                      <div>
+                        <label className="text-sm font-medium mb-1.5 block">Company</label>
+                        <Input required name="company" placeholder="Your Business Name" className="rounded-lg" />
+                      </div>
+                      <div>
+                        <label className="text-sm font-medium mb-1.5 block">How can we help?</label>
+                        <Textarea
+                          required
+                          name="message"
+                          placeholder="Tell us about your team size, current tools, and what you're looking for…"
+                          className="rounded-lg min-h-[100px]"
+                        />
+                      </div>
 
-                  <p className="text-xs text-muted-foreground text-center">We'll respond within one business day.</p>
-                </div>
-              </form>
+                      <motion.button
+                        type="submit"
+                        disabled={loading}
+                        whileHover={!loading ? { scale: 1.02 } : {}}
+                        whileTap={!loading ? { scale: 0.98 } : {}}
+                        transition={{ duration: 0.15 }}
+                        className="w-full py-3 px-6 rounded-lg font-semibold text-sm bg-gradient-to-r from-[#1E1B4B] to-[#4F46E5] text-white shadow-md disabled:opacity-70 transition-opacity flex items-center justify-center gap-2"
+                      >
+                        {loading ? (
+                          <>
+                            <Loader2 size={16} className="animate-spin" />
+                            Sending…
+                          </>
+                        ) : (
+                          "Send Message"
+                        )}
+                      </motion.button>
+
+                      <p className="text-xs text-muted-foreground text-center">We'll respond within one business day.</p>
+                    </div>
+                  </motion.form>
+                )}
+              </AnimatePresence>
             </ScrollReveal>
           </div>
         </div>
