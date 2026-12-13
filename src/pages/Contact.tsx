@@ -47,7 +47,6 @@ const Contact = () => {
       if (!res.ok) throw new Error("Request failed");
 
       setSent(true);
-      toast.success("Message sent! We'll get back to you within 24 hours.", { duration: 6000 });
       formRef.current?.reset();
     } catch {
       toast.error("Something went wrong. Please try again or email us directly.", { duration: 6000 });
